@@ -47,3 +47,4 @@ Works in all modern browsers that support localStorage and ES6 features.
 - Employee IDs are auto-generated.
 - Data is stored locally and will persist between browser sessions.
 - No server-side backend is required.
+this is another change
